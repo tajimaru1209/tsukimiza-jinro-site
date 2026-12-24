@@ -1,0 +1,20 @@
+:root{--bg:#0B1118;--ink:#ECEAE4;--sub:#A3ACB6;--lamp:#FF9A4D;--red:#FF9A4D;--card:#141D27;--line:rgba(217,220,224,.18)}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% 0%,#33475C 0%,var(--bg) 55%) fixed;color:var(--ink);font-family:"Hiragino Mincho ProN","Yu Mincho",serif;line-height:1.95;font-size:16px}
+main{max-width:720px;margin:0 auto;padding:32px 18px 48px}
+header{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+header img{width:64px;height:64px;border-radius:15px;box-shadow:0 0 22px rgba(255,154,77,.18)}
+h1{font-size:min(28px,5.8vw);margin:0;letter-spacing:.02em}
+.tag{color:var(--sub);font-size:14px;margin:0}
+h2{font-size:19px;margin:40px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line);letter-spacing:.08em}
+h2::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--red);margin-right:10px;vertical-align:middle;box-shadow:0 0 8px var(--red)}
+h3{font-size:16px;margin:20px 0 4px}
+p,li{margin:6px 0}
+.lead{font-size:17px}
+.note{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:14px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+td,th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left}
+a{color:var(--lamp)}
+small,footer{color:var(--sub)}
+footer{margin-top:40px;font-size:13px}
+th{white-space:nowrap;padding-right:14px;vertical-align:top}
